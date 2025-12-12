@@ -1,0 +1,10 @@
+Company,Age,Salary,Purchased
+France,44,72000,No
+Spain,27,480000,Yes
+Germany,30,45000,No
+Spain,38,55000,No
+Germany,40,NaN,Yes
+India,35,45000,YEs
+Germany,30,54000,No
+INdia,35,65000,No
+Germany,40,NaN,Yes
